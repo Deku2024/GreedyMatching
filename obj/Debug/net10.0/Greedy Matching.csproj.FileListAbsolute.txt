@@ -1,0 +1,14 @@
+C:\Users\hirah\Documents\VS-Code\Greedy Matching\bin\Debug\net10.0\Greedy Matching.exe
+C:\Users\hirah\Documents\VS-Code\Greedy Matching\bin\Debug\net10.0\Greedy Matching.deps.json
+C:\Users\hirah\Documents\VS-Code\Greedy Matching\bin\Debug\net10.0\Greedy Matching.runtimeconfig.json
+C:\Users\hirah\Documents\VS-Code\Greedy Matching\bin\Debug\net10.0\Greedy Matching.dll
+C:\Users\hirah\Documents\VS-Code\Greedy Matching\bin\Debug\net10.0\Greedy Matching.pdb
+C:\Users\hirah\Documents\VS-Code\Greedy Matching\obj\Debug\net10.0\Greedy Matching.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hirah\Documents\VS-Code\Greedy Matching\obj\Debug\net10.0\Greedy Matching.AssemblyInfoInputs.cache
+C:\Users\hirah\Documents\VS-Code\Greedy Matching\obj\Debug\net10.0\Greedy Matching.AssemblyInfo.cs
+C:\Users\hirah\Documents\VS-Code\Greedy Matching\obj\Debug\net10.0\Greedy Matching.csproj.CoreCompileInputs.cache
+C:\Users\hirah\Documents\VS-Code\Greedy Matching\obj\Debug\net10.0\Greedy Matching.dll
+C:\Users\hirah\Documents\VS-Code\Greedy Matching\obj\Debug\net10.0\refint\Greedy Matching.dll
+C:\Users\hirah\Documents\VS-Code\Greedy Matching\obj\Debug\net10.0\Greedy Matching.pdb
+C:\Users\hirah\Documents\VS-Code\Greedy Matching\obj\Debug\net10.0\Greedy Matching.genruntimeconfig.cache
+C:\Users\hirah\Documents\VS-Code\Greedy Matching\obj\Debug\net10.0\ref\Greedy Matching.dll
